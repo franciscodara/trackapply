@@ -1,0 +1,23 @@
+{
+  "name": "trackapply-extension",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "version": "1.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "fix-names": "node scripts/fix-dist-names.mjs",
+    "verify": "node scripts/verify-dist.mjs",
+    "build": "tsc && vite build && npm run fix-names && npm run verify",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.7.1",
+    "@types/chrome": "^0.2.2",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.1"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.109.0"
+  }
+}
