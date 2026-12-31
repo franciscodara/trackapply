@@ -1,6 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 import { Shield, ArrowLeft } from 'lucide-react'
+import { GitHubIcon, GITHUB_REPO_URL } from '../components/common/GitHubIcon'
 
 const Section: React.FC<{ title: string; children: React.ReactNode }> = ({
   title,
@@ -344,9 +345,21 @@ export const PrivacyPage: React.FC = () => {
 
       {/* Footer */}
       <footer className="border-t border-slate-800/60 mt-8 py-6">
-        <div className="max-w-4xl mx-auto px-6 flex items-center justify-between text-sm text-slate-500">
+        <div className="max-w-4xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-500">
           <span>© 2026 TrackApply. All rights reserved.</span>
-          <span>Privacy Policy · Last updated {lastUpdated}</span>
+          <div className="flex items-center gap-4">
+            <a
+              href={GITHUB_REPO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-slate-400 hover:text-indigo-400 transition-colors"
+            >
+              <GitHubIcon className="w-4 h-4" />
+              <span>GitHub</span>
+            </a>
+            <span className="text-slate-800">•</span>
+            <span>Privacy Policy · Last updated {lastUpdated}</span>
+          </div>
         </div>
       </footer>
     </div>

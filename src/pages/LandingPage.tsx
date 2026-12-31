@@ -14,6 +14,7 @@ import {
   IndeedMiniIcon,
   LinkedinMiniIcon,
 } from '../components/landing/PlatformIcons'
+import { GitHubIcon, GITHUB_REPO_URL } from '../components/common/GitHubIcon'
 
 export const LandingPage: React.FC = () => {
   const { user, loading } = useAuth()
@@ -226,6 +227,16 @@ export const LandingPage: React.FC = () => {
           </div>
 
           <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 text-sm text-slate-500">
+            <a
+              href={GITHUB_REPO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-slate-400 hover:text-indigo-400 transition-colors"
+            >
+              <GitHubIcon className="w-4 h-4" />
+              <span>GitHub</span>
+            </a>
+            <span className="hidden sm:inline text-slate-800">•</span>
             <a
               href="mailto:contato@codara.tech"
               className="hover:text-indigo-400 transition-colors"

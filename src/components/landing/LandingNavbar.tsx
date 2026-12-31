@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Menu, X, ArrowRight } from 'lucide-react'
+import { GitHubIcon, GITHUB_REPO_URL } from '../common/GitHubIcon'
 
 const NAV_LINKS = [
   { href: '#recursos', label: 'Recursos' },
@@ -80,6 +81,16 @@ export const LandingNavbar: React.FC = () => {
               {item.label}
             </a>
           ))}
+          <a
+            href={GITHUB_REPO_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Repositório do TrackApply no GitHub"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-sm font-medium text-slate-300 hover:text-white hover:bg-white/[0.05] transition-colors"
+          >
+            <GitHubIcon className="w-4 h-4" />
+            <span>GitHub</span>
+          </a>
         </nav>
 
         {/* Actions */}
@@ -127,6 +138,16 @@ export const LandingNavbar: React.FC = () => {
               {item.label}
             </a>
           ))}
+          <a
+            href={GITHUB_REPO_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setMobileOpen(false)}
+            className="flex items-center gap-2 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/[0.06] transition-colors"
+          >
+            <GitHubIcon className="w-4 h-4" />
+            <span>GitHub</span>
+          </a>
           <Link
             to="/auth"
             onClick={() => setMobileOpen(false)}

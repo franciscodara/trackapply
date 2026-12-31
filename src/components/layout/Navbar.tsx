@@ -6,6 +6,7 @@ import { ContactModal } from '../common/ContactModal'
 
 import { useAuth } from '../../context/AuthContext'
 import { Sparkles, User as UserIcon, BarChart3, Settings, Kanban, Globe, LogOut, Heart } from 'lucide-react'
+import { GitHubIcon, GITHUB_REPO_URL } from '../common/GitHubIcon'
 
 const ONBOARDING_KEY = 'trackapply_has_seen_onboarding'
 
@@ -139,6 +140,17 @@ export const Navbar: React.FC = () => {
               <Settings className="w-4 h-4 text-indigo-400" />
               <span className="hidden sm:inline">Colunas</span>
             </button>
+
+            <a
+              href={GITHUB_REPO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Ver repositório no GitHub"
+              aria-label="Ver repositório do TrackApply no GitHub"
+              className="p-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700/80 hover:border-slate-600 text-slate-300 hover:text-white transition-all shadow-sm"
+            >
+              <GitHubIcon className="w-4 h-4" />
+            </a>
 
             {user && (
               <div className="flex items-center gap-2 pl-2 border-l border-slate-800">
