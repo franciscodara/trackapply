@@ -15,7 +15,7 @@
     "@crxjs/vite-plugin": "^2.7.1",
     "@types/chrome": "^0.2.2",
     "typescript": "~6.0.2",
-    "vite": "^8.1.1"
+    "vite": "^8.4.6"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.109.0"
